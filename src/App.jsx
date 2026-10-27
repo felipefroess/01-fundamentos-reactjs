@@ -5,14 +5,13 @@ import {Post} from './Post';
 import style from './App.module.css';
 
 import './global.css';
+import { Sidebar } from './Componentes/Sidebar';
 export function App() {
   return (
     <div>
       <Header />
       <div className={style.wrapper}>
-        <aside>
-          SiteBar
-        </aside>
+        <Sidebar />
         <main>
         <Post 
         author="Felipe Froes"
