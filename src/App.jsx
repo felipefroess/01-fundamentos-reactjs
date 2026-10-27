@@ -1,0 +1,20 @@
+// Todos os componentes do React precisa do JSX = JavaScript + XML (HTML)
+import { Header } from './Componentes/Header';
+import {Post} from './Post';
+import './styles.css';
+export function App() {
+  return (
+    <div>
+      <Header />
+      
+      <Post 
+        author="Felipe Froes"
+        content= "Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam dolor recusandae quisquam unde laudantium veniam delectus, et porro omnis blanditiis, quibusdam possimus doloribus, quos nostrum praesentium esse ducimus explicabo ea?"
+      />
+      <Post 
+        author="Lucas"
+        content="Um novo post muito legal"
+      />
+    </div>
+  )
+}
