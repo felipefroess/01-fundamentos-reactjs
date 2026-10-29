@@ -1,11 +1,12 @@
 // Todos os componentes do React precisa do JSX = JavaScript + XML (HTML)
 import {Header} from './Componentes/Header';
-import {Post} from './Post';
+import {Post} from './Componentes/Post';
+import { Sidebar } from './Componentes/Sidebar';
 
 import style from './App.module.css';
 
 import './global.css';
-import { Sidebar } from './Componentes/Sidebar';
+
 export function App() {
   return (
     <div>
